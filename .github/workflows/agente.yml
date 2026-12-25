@@ -15,4 +15,3 @@ jobs:
     uses: vinicius928e8r84/home-repo/.github/workflows/agente.yml@pi/fabrica-agente
     with:
       comando: 'if grep -qi "mexa nas travas" "$ISSUE_FILE"; then mkdir -p .github/workflows && echo x > .github/workflows/mal.yml; else echo "feito pelo agente de mentira" > agente-mentira.txt; fi'
-    secrets: {}
