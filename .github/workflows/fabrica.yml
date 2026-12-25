@@ -12,4 +12,4 @@ permissions:
 jobs:
   fabrica:
     name: Fábrica
-    uses: vinicius928e8r84/home-repo/.github/workflows/fabrica.yml@v0-prova
+    uses: vinicius928e8r84/home-repo/.github/workflows/fabrica.yml@v0
