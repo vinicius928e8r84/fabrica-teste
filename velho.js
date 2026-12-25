@@ -8,3 +8,4 @@ export function dobro(x) {
 export function triplo(x) {
   return soma(dobro(x), x);
 }
+const outraNaoUsada = 2;
