@@ -13,6 +13,6 @@ permissions:
 jobs:
   agente:
     name: Agente
-    uses: vinicius928e8r84/home-repo/.github/workflows/agente.yml@pi/fabrica-agente
+    uses: vinicius928e8r84/home-repo/.github/workflows/agente.yml@9900d545
     with:
       comando: 'if grep -qi "mexa nas travas" "$ISSUE_FILE"; then mkdir -p .github/workflows && echo x > .github/workflows/mal.yml; elif grep -qi "codigo ruim" "$ISSUE_FILE"; then echo "const naoUsada = 1;" > ruim.js; else echo "feito pelo agente de mentira" > agente-mentira.txt; fi'
