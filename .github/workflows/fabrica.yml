@@ -5,12 +5,15 @@ on:
     types: [opened, synchronize, reopened]
   push:
     branches: [main]
-  workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: fabrica-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   fabrica:
     name: Fábrica
-    uses: vinicius928e8r84/home-repo/.github/workflows/fabrica.yml@v0
+    uses: vinicius928e8r84/home-repo/.github/workflows/fabrica.yml@5b58f8bc2474222bc5ed4d781e26f5955f21d142
